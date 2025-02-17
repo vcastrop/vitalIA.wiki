@@ -24,8 +24,7 @@
 ## 1. Introduction
 ### 1.1 Purpose
 
-Vital IA is a digital tool designed to optimize the management of medical appointments at the University EAFIT Health Service. Using artificial intelligence, the chatbot facilitates the scheduling, rescheduling, and cancellation of appointments automatically, improving operational efficiency and providing convenience to the user. Additionally, the system will send automatic reminders to patients. The solution aims to simplify the experience for students, professors, and administrative staff, allowing for more efficient management of medical appointments.
-
+Vital IA is a digital tool designed to optimize medical appointment management at Universidad EAFIT's healthcare service. Using artificial intelligence, the chatbot facilitates automatic scheduling, rescheduling, and cancellation of appointments, improving operational efficiency and providing convenience to users. Additionally, the system will send automatic reminders to patients. The solution aims to simplify the experience for students, faculty, and administrative staff, allowing for more agile appointment management.
 
 
 
@@ -33,18 +32,69 @@ Vital IA is a digital tool designed to optimize the management of medical appoin
 
 ### 1.2 Scope
 
+Includes:
+
+Automation of medical appointment management: Development of an AI-based chatbot that allows users to schedule, cancel, and reschedule medical appointments automatically.
+
+Medication finder and price comparison: The system will provide information on nearby pharmacies where users can purchase prescribed medications and compare prices.
+
+Automatic medication reminders: Implementation of a system that will send notifications to users to remind them to take their medications on time.
+
+Medication inventory management: Users will be able to track their remaining medication stock and receive notifications when they need to restock.
+
+Medical appointment rescheduling notifications: Users will receive alerts when an appointment is canceled and can decide whether to take the available slot.
+
+Medical test result access: Users can view, download, and share their test results directly from the system.
+
+Medical service rating system: After each medical appointment, users will receive a satisfaction survey to evaluate the service and contribute to its improvement.
+
+Pre-appointment document reminders: The system will notify users if they need to bring specific documents or follow special instructions before their appointment.
+
+Medical document storage: Users will be able to upload and manage medical documents such as test results, prescriptions, and radiographs for better record-keeping.
+
+Does not include:
+
+Payment or billing management: This project does not cover the management of payments associated with medical appointments.
+
+Integration with external healthcare systems: The project will not include integration with healthcare systems outside Universidad EAFIT.
+
+Development of a mobile application: The system will be available only as a web interface; a mobile app will not be developed in this phase of the project.
 
 
 
 ### 1.3 Product overview
+
 #### 1.3.1 Product perspective
 
-Vital IA is an initiative that seeks to integrate in the future with the existing medical appointment management system at the University EAFIT, enabling the automation of the scheduling process and the elimination of human errors. This system positions itself as a user assistance tool, offering a smoother and more efficient user experience. Through artificial intelligence, Vital IA facilitates interaction with patients, improving appointment availability and reducing wait times. In the future, the platform is expected to be expanded to include the management of other medical services within the university.
+Vital IA is an initiative that seeks future integration with Universidad EAFIT's existing medical appointment management system, allowing process automation and minimizing human errors. This system is positioned as a user service tool, offering a smoother and more efficient experience. Through artificial intelligence, Vital IA facilitates patient interaction, improving appointment availability and reducing waiting times. Future expansions may include additional healthcare services within the university.
 
 #### 1.3.2 Product functions
 
+Chatbot-based medical appointment scheduling, rescheduling, and cancellation.
+
+Automatic notifications for appointment confirmations, reminders, and cancellations.
+
+AI-powered medication finder with pharmacy comparisons.
+
+Medication intake reminders and inventory tracking.
+
+Quick access to medical test results with download and sharing options.
+
+Patient satisfaction rating system for service improvement.
+
+Document management system for storing medical records, prescriptions, and test results.
 
 #### 1.3.3 User characteristics
+
+Students, faculty, and administrative staff of Universidad EAFIT: Primary users who require medical appointment scheduling and health-related services.
+
+Patients with prescribed medication: Users who need reminders and inventory tracking for their treatments.
+
+Individuals needing medical document management: Users who want to store and access their medical records easily.
+
+Users with accessibility needs: The system will include usability features to assist those with reduced mobility or difficulty typing.
+
+
 
 
 #### 1.3.4 Limitations
