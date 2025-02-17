@@ -44,7 +44,7 @@ Vital IA is a digital tool designed to optimize medical appointment management a
 
 * Medical appointment rescheduling notifications: Users will receive alerts when an appointment is canceled and can decide whether to take the available slot.
 
-* Medical test result access: Users can view, download, and share their test results directly from the system.
+* Medical test result access: Users can view, upload, and share their test results directly to the system.
 
 * Medical service rating system: After each medical appointment, users will receive a satisfaction survey to evaluate the service and contribute to its improvement.
 
@@ -78,7 +78,7 @@ Vital IA is an initiative that seeks future integration with Universidad EAFIT's
 
 * Medication intake reminders and inventory tracking.
 
-* Quick access to medical test results with download and sharing options.
+* Quick access to medical test results with upload and sharing options.
 
 * Patient satisfaction rating system for service improvement.
 
@@ -98,6 +98,19 @@ Vital IA is an initiative that seeks future integration with Universidad EAFIT's
 
 
 #### 1.3.4 Limitations
+
+* Technical and operational limitations:*
+
+* Dependency on internet connection: The system requires a stable internet connection to function properly. In case of network interruptions, the platform will not be available for appointment management or reminders.
+
+* Scalability limitations: The implementation of Vital IA is focused on the healthcare services of Universidad EAFIT and is not designed to be scaled to an institutional level or to integrate other healthcare services in this phase.
+
+* Limited chatbot capabilities: Although the chatbot is AI-based, its interaction capacity is restricted to a specific set of tasks (scheduling appointments, sending reminders, etc.) and cannot perform complex tasks outside of these limits.
+
+* Not available on mobile devices: In this phase, the system is limited to a web platform, with no mobile application available for users.
+
+* Data integration restrictions: The system will not have the ability to integrate with external healthcare systems or databases outside the services provided by Universidad EAFIT.
+
 
 
 ### 1.4 Definitions
