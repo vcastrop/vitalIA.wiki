@@ -32,33 +32,33 @@ Vital IA is a digital tool designed to optimize medical appointment management a
 
 ### 1.2 Scope
 
-Includes:
+**Includes:**
 
-Automation of medical appointment management: Development of an AI-based chatbot that allows users to schedule, cancel, and reschedule medical appointments automatically.
+* Automation of medical appointment management: Development of an AI-based chatbot that allows users to schedule, cancel, and reschedule medical appointments automatically.
 
-Medication finder and price comparison: The system will provide information on nearby pharmacies where users can purchase prescribed medications and compare prices.
+* Medication finder and price comparison: The system will provide information on nearby pharmacies where users can purchase prescribed medications and compare prices.
 
-Automatic medication reminders: Implementation of a system that will send notifications to users to remind them to take their medications on time.
+* Automatic medication reminders: Implementation of a system that will send notifications to users to remind them to take their medications on time.
 
-Medication inventory management: Users will be able to track their remaining medication stock and receive notifications when they need to restock.
+* Medication inventory management: Users will be able to track their remaining medication stock and receive notifications when they need to restock.
 
-Medical appointment rescheduling notifications: Users will receive alerts when an appointment is canceled and can decide whether to take the available slot.
+* Medical appointment rescheduling notifications: Users will receive alerts when an appointment is canceled and can decide whether to take the available slot.
 
-Medical test result access: Users can view, download, and share their test results directly from the system.
+* Medical test result access: Users can view, download, and share their test results directly from the system.
 
-Medical service rating system: After each medical appointment, users will receive a satisfaction survey to evaluate the service and contribute to its improvement.
+* Medical service rating system: After each medical appointment, users will receive a satisfaction survey to evaluate the service and contribute to its improvement.
 
-Pre-appointment document reminders: The system will notify users if they need to bring specific documents or follow special instructions before their appointment.
+* Pre-appointment document reminders: The system will notify users if they need to bring specific documents or follow special instructions before their appointment.
 
-Medical document storage: Users will be able to upload and manage medical documents such as test results, prescriptions, and radiographs for better record-keeping.
+* Medical document storage: Users will be able to upload and manage medical documents such as test results, prescriptions, and radiographs for better record-keeping.
 
-Does not include:
+**Does not include:** 
 
-Payment or billing management: This project does not cover the management of payments associated with medical appointments.
+* Payment or billing management: This project does not cover the management of payments associated with medical appointments.
 
-Integration with external healthcare systems: The project will not include integration with healthcare systems outside Universidad EAFIT.
+* Integration with external healthcare systems: The project will not include integration with healthcare systems outside Universidad EAFIT.
 
-Development of a mobile application: The system will be available only as a web interface; a mobile app will not be developed in this phase of the project.
+* Development of a mobile application: The system will be available only as a web interface; a mobile app will not be developed in this phase of the project.
 
 
 
@@ -70,29 +70,29 @@ Vital IA is an initiative that seeks future integration with Universidad EAFIT's
 
 #### 1.3.2 Product functions
 
-Chatbot-based medical appointment scheduling, rescheduling, and cancellation.
+* Chatbot-based medical appointment scheduling, rescheduling, and cancellation.
 
-Automatic notifications for appointment confirmations, reminders, and cancellations.
+* Automatic notifications for appointment confirmations, reminders, and cancellations.
 
-AI-powered medication finder with pharmacy comparisons.
+* AI-powered medication finder with pharmacy comparisons.
 
-Medication intake reminders and inventory tracking.
+* Medication intake reminders and inventory tracking.
 
-Quick access to medical test results with download and sharing options.
+* Quick access to medical test results with download and sharing options.
 
-Patient satisfaction rating system for service improvement.
+* Patient satisfaction rating system for service improvement.
 
-Document management system for storing medical records, prescriptions, and test results.
+* Document management system for storing medical records, prescriptions, and test results.
 
 #### 1.3.3 User characteristics
 
-Students, faculty, and administrative staff of Universidad EAFIT: Primary users who require medical appointment scheduling and health-related services.
+* Students, faculty, and administrative staff of Universidad EAFIT: Primary users who require medical appointment scheduling and health-related services.
 
-Patients with prescribed medication: Users who need reminders and inventory tracking for their treatments.
+* Patients with prescribed medication: Users who need reminders and inventory tracking for their treatments.
 
-Individuals needing medical document management: Users who want to store and access their medical records easily.
+* Individuals needing medical document management: Users who want to store and access their medical records easily.
 
-Users with accessibility needs: The system will include usability features to assist those with reduced mobility or difficulty typing.
+* Users with accessibility needs: The system will include usability features to assist those with reduced mobility or difficulty typing.
 
 
 
