@@ -116,6 +116,19 @@ Vital IA is an initiative that seeks future integration with Universidad EAFIT's
 ### 1.4 Definitions
 
 
+* **Chatbot:** An automated system that uses artificial intelligence to interact with users via text or voice. In Vital IA, the chatbot is used to manage medical appointments, send reminders, and answer health-related queries.
+
+* **Artificial Intelligence (AI):** Technology that enables machines to simulate human cognitive functions, such as learning and decision-making. In this project, AI is used to optimize the process of scheduling appointments and managing medication reminders.
+
+* **Automatic reminder:** A notification sent automatically to the user to remind them of important events, such as taking medications or upcoming medical appointments.
+
+* **Medication inventory management:** A system that allows users to track their medication stock and receive alerts when they need to restock.
+
+* **Web interface:** The platform through which users interact with the system, available online through a web browser, without the need for mobile apps.
+
+* **User:** A person who uses the system to manage medical appointments, receive reminders, or store medical documents. In the context of Vital IA, users are primarily students, administrative staff, and professors at Universidad EAFIT.
+
+
 ## 2. References
 
 ## 3. Specific requirements
