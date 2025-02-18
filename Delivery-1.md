@@ -152,9 +152,95 @@ Vital IA is an initiative that seeks future integration with Universidad EAFIT's
 
 ## 3. Specific requirements
 ### 3.1 External interfaces
+### Medication Finder API 
+It allows users to locate pharmacies where they can purchase prescribed medications by manually entering the drug name or uploading a medical prescription. The system processes this input and retrieves a list of pharmacies, displaying essential details such as contact information, location, and real-time pricing, ensuring accuracy through continuous database updates. The input data originates from user entries or scanned prescription documents, while the output is structured in JSON format, making it compatible with other modules. The search function ensures results are retrieved within milliseconds, with location-based filtering optimizing response times. This API integrates with the Document Scanning feature to extract prescription details and with the Medication Inventory Management system to suggest refills when stock is low. Users receive a confirmation message upon successful retrieval, while an error message appears if no pharmacies are found.
+
+### The Medication Inventory Management API 
+It enables users to monitor their available medications by entering data manually or syncing with the Medication Reminder System. Each logged medication intake updates the inventory in real time, ensuring users receive notifications three days before a medication runs out. The input includes user-reported stock levels, scanned prescription data, and automatic updates from medication reminders, while the output consists of inventory details such as medication name, remaining quantity, and estimated depletion date. Information is presented in JSON format, ensuring compatibility with other modules. Notifications follow a predefined schedule, triggering alerts before critical stock levels are reached. If a medication supply is low, the system generates an automatic notification, while an error message is displayed if data is insufficient. This feature is integrated with the Medication Reminder System to update stock automatically, with the Medication Finder to locate pharmacies for restocking, and with Document Storing to save prescription records for better tracking.
+
+### The Medical Appointment Scheduler API
+This API provides users with the ability to book, manage, and reschedule medical appointments by selecting a specialty, date, and time. The system ensures only available time slots are displayed, preventing scheduling conflicts through real-time updates. Input data includes user-selected parameters such as specialty and preferred date, while the output consists of confirmed appointment details formatted in JSON. The scheduler operates within a 24-hour format, with response times optimized to provide near-instant feedback. It is closely integrated with the Medical Appointment Rescheduling API, allowing users to modify appointments seamlessly. If a scheduling request is successful, a confirmation message is provided; otherwise, users receive an error notification. Additionally, this API links with the Document Reminder System to notify users about required documents before their appointment.
+
+### The Medication Reminder System
+Ensures users take their prescribed medications on time by sending push notifications based on their prescription schedule or manual input. Users can configure reminders within a 24-hour format, adjusting notification preferences to suit their needs. The input consists of scheduled medication times, user-set preferences, and prescription details extracted from the Medication Inventory Management system. The output includes push notifications and text messages confirming delivery or informing users of failures. The system updates the Medication Inventory Management module each time a dose is logged as taken, ensuring stock levels remain accurate. Notifications are triggered based on predefined schedules and user preferences, ensuring timely reminders. If a reminder fails to send, the user is alerted with an error message.
+
+### The Medical Document Storage API 
+Allows users to upload and categorize medical records such as prescriptions, test results, and reports. It supports multiple file formats, including PDF, JPG, and PNG, ensuring immediate retrieval while managing file sizes within predefined limits. The input consists of user-uploaded documents, categorized based on extracted metadata, while the output includes document storage confirmations and retrieval success messages. Integration with the Medical Appointment Scheduler ensures users receive document reminders linked to their appointments. If an upload is successful, a confirmation message is displayed; otherwise, an error notification appears. The system organizes documents chronologically and by category, optimizing searchability for the user.
+### The Test Results Access API 
+Allows users to quickly access their saved medical test results, ensuring they can review them whenever needed. The system enables users to view previously saved test results within the application, maintaining an organized structure based on date and type to facilitate quick searches. Additionally, users have the option to download or share their test results securely.
+The input consists of test results stored by the user, while the output is the structured presentation of these results within the app interface. Users can search for specific test results by filtering them based on date or type, enhancing accessibility.
+The system operates in real time, providing immediate access to stored test results. If test records exist, they are displayed accordingly; otherwise, an error message informs the user that no results are available.
+
+### The Medical Service Rating API
+Allows users to provide feedback on their medical experience by completing a brief satisfaction survey after each appointment. The system automatically prompts users to rate aspects such as professionalism, punctuality, and ease of system use. Input data includes user ratings and optional comments, while the output consists of structured feedback stored anonymously and sent to the administrative area for analysis. This API integrates with the Medical Appointment Scheduler to ensure surveys are triggered immediately after an appointment is marked as completed. If feedback is submitted successfully, a confirmation message is displayed; otherwise, users receive an error notification.
+
+### The Medical Appointment Rescheduling API
+Notifies users when an earlier appointment becomes available due to cancellations. Users can choose to accept or decline the new time slot, and if accepted, the system updates their appointment details automatically. The input consists of real-time availability updates from the Medical Appointment Scheduler, while the output includes appointment modification confirmations formatted in JSON. Timing constraints ensure that new slots are offered within minutes of availability. This API works closely with the Medical Appointment Scheduler to prevent scheduling conflicts, ensuring accuracy in appointment records. Users receive confirmation messages for successful rescheduling, while an error notification is displayed if the slot is no longer available.
+
+### -	Documents Reminder for Medical Appointment 
+Ensures users bring necessary documents or follow preparation instructions before their medical appointments. Upon scheduling an appointment, the system generates a notification listing required documents or preparation steps. The input consists of predefined document requirements linked to different appointment types, while the output includes reminders formatted in JSON. Notifications are sent 24 hours before the scheduled appointment, giving users ample time to prepare. This feature integrates with the Medical Appointment Scheduler API to ensure appointment details and document requirements are aligned. Users receive a confirmation message upon acknowledgment, while an error notification appears if the reminder cannot be delivered.
 
 
 ### 3.2 Functions
+**FR01 – User Registration:**
+The system shall allow a user to create an account using an email address and a password, capturing only the essential information (such as the user's name, email, and password). This requirement is necessary to uniquely identify each user and will be verified through successful registration tests without imposing specific details regarding the underlying storage technology.
+
+**FR02 – User Authentication:**
+The system shall allow a user to log in using valid credentials. This requirement is essential to ensure secure access to the application's functionalities and will be verified by confirming that only valid credentials permit access, without specifying the underlying authentication mechanism.
+
+**FR03 – Password Recovery:**
+The system shall enable a user to recover a forgotten password by sending a password reset link to the email address associated with the account. This requirement is critical for maintaining continuous access and will be verified by testing that the reset link is successfully sent, without detailing internal encryption or security processes.
+
+**FR04 – Medical Appointment Scheduling:**
+The system shall allow a user to schedule a medical appointment by selecting an available specialty, date, and time. This requirement is fundamental for appointment management and will be verified by confirming that an appointment record is created when the user selects the required parameters.
+
+**FR05 – Appointment Cancellation:**
+The system shall permit a user to cancel a previously scheduled medical appointment provided that the cancellation occurs at least 24 hours in advance. This requirement prevents scheduling conflicts and will be verified through tests that confirm the appointment is either removed or rescheduled within the specified time frame.
+
+**FR06 – Appointment Rescheduling Notification:**
+The system shall notify a user in real time when an earlier appointment slot becomes available due to cancellations, thereby allowing the user to accept or decline the new option. This requirement is essential for optimizing appointment availability and will be verified by confirming that the notification is received on the user's device.
+
+**FR07 – Appointment Confirmation:**
+The system shall send a confirmation message to the user immediately after an appointment is scheduled or rescheduled, including all pertinent appointment details. This requirement is necessary for effective communication and will be verified by confirming the receipt of the confirmation message.
+
+**FR08 – Medication Finder:**
+The system shall allow a user to search for pharmacies where prescribed medications can be purchased by either manually entering the drug name or uploading a medical prescription. This requirement is essential for facilitating medication acquisition and will be verified by ensuring that the search returns correctly structured results.
+
+**FR09 – Display Pharmacy Information:**
+The system shall display the contact details, location, and pricing information of the pharmacies found in a structured and unambiguous format. This requirement is necessary for enabling users to accurately compare options and will be verified by visually inspecting the presented data.
+
+**FR10 – Medication Inventory Management:**
+The system shall automatically update the user's medication inventory each time a dose is recorded as taken, thereby enabling real-time tracking of available stock. This requirement is indispensable for maintaining treatment continuity and will be verified by confirming that inventory records are updated accordingly.
+
+**FR11 – Medication Refill Notification:**
+The system shall send a notification to the user three days before a medication is predicted to run out, ensuring that the user has sufficient time to obtain a refill. This requirement is critical for preventing treatment interruptions and will be verified by testing that the alert is issued within the stipulated timeframe.
+
+**FR12 – Medication Reminder:**
+The system shall send push notifications to the user at the scheduled times for medication intake. This requirement is crucial to ensure adherence to the prescribed medication regimen and will be verified by confirming that notifications are delivered at the correct times without detailing the specific sending mechanism.
+
+**FR13 – Medical Document Upload:**
+The system shall allow a user to upload medical documents in PDF, JPG, or PNG formats, with each file restricted to a maximum size of 5 MB. This requirement is essential for ensuring traceability of medical information and will be verified by testing the upload of files that meet the specified criteria.
+
+**FR14 – Medical Document Categorization:**
+The system shall categorize uploaded medical documents—either automatically or through manual intervention—into predefined categories (such as prescriptions or test results). This requirement is necessary for organizing information clearly and will be verified by confirming that documents are correctly classified within the system.
+
+**FR15 – Access to Medical Test Results:**
+The system shall allow a user to access and view saved medical test results, organizing them by date and type to facilitate quick searches. This requirement is indispensable for rapid retrieval of test information and will be verified by confirming the correct presentation of the requested results.
+
+**FR16 – Download and Sharing of Test Results:**
+The system shall provide the option for a user to download or share medical test results in standard formats. This requirement is necessary for the effective transfer of information and will be verified through tests that confirm the functionality of both downloading and sharing features.
+
+**FR17 – Medical Service Rating:**
+The system shall prompt a user to complete a brief satisfaction survey after each appointment to rate aspects such as professionalism and punctuality. This requirement is fundamental for continuous improvement of service quality and will be verified by ensuring that the survey responses are received and recorded.
+
+**FR18 – Centralized Notifications Management:**
+The system shall offer a centralized feature for managing all notifications related to appointments, medication reminders, and document requirements. This requirement is essential for consolidating user communication and will be verified by confirming that alerts are effectively administered through the user interface.
+
+**FR19 – User Profile Management:**
+The system shall allow a user to view and update personal information, including medical history details, ensuring that the data remains current without imposing specific storage format constraints. This requirement is indispensable for personalizing the service and will be verified by confirming that profile updates are successfully processed.
+
+**FR20 – Action Logging and Audit Trail:**
+The system shall log all critical user actions—such as scheduling, canceling, or rescheduling appointments, uploading documents, and recording medication intake—thereby enabling traceability and auditability. This requirement is necessary for ensuring security and facilitating incident resolution, and will be verified by inspecting the activity logs maintained by the system.
 
 
 ### 3.3 Usability Requirements
