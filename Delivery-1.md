@@ -135,7 +135,7 @@ Vital IA is an initiative that seeks future integration with Universidad EAFIT's
 
 2. **User assumptions based on the university community**: Since no formal user interviews were conducted, the user stories were created based on the developers' experiences and observations as students and members of the university community, reflecting the needs and behaviors of the target users.
 
-3. **ChatGPT, OpenAI**: Assistance in structuring and drafting the documentation and providing guidance on the development of the project.
+3. **ChatGPT, OpenAI**: Assistance in structuring the documentation and providing guidance on the development of the project.
 
 4. **Java Documentation**: Oracle’s official documentation on Java programming language, providing the necessary resources and guidelines for the development of the project. [Link](https://docs.oracle.com/en/java/)
 
