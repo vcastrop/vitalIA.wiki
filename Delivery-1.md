@@ -23,12 +23,8 @@
 
 ## 1. Introduction
 ### 1.1 Purpose
-
-Vital IA is a digital tool designed to optimize medical appointment management at Universidad EAFIT's healthcare service. Using artificial intelligence, the chatbot facilitates automatic scheduling, rescheduling, and cancellation of appointments, improving operational efficiency and providing convenience to users. Additionally, the system will send automatic reminders to patients. The solution aims to simplify the experience for students, faculty, and administrative staff, allowing for more agile appointment management.
-
-
-
-
+To revolutionize healthcare management by simplifying and automating critical aspects of medical consultations and patient care.
+Vital IA is a digital tool designed to optimize medical processes between patients and medical entities, in this context at EAFIT's University odontology healthcare service. Integrating artificial intelligence to optimize processes such as scheduling, rescheduling, cancellation of medical appointments, improving operational efficiency and providing convenience to users. Additionally, the system will send automatic reminders about medications, documents needed prior appointment to patients. The solution aims to simplify the experience for users, in this case students, allowing for more agile appointment management. Also, this features seek to give the patients more control and tracking over their medical treatments.
 
 ### 1.2 Scope
 
