@@ -129,7 +129,26 @@ Vital IA is an initiative that seeks future integration with Universidad EAFIT's
 * **User:** A person who uses the system to manage medical appointments, receive reminders, or store medical documents. In the context of Vital IA, users are primarily students, administrative staff, and professors at Universidad EAFIT.
 
 
-## 2. References
+### 2. References
+
+1. **Consultation with Universidad EAFIT’s medical service**: Informal consultation with the university’s healthcare service provided context on the medical appointment management process, helping to shape the scope of the project.
+
+2. **User assumptions based on the university community**: Since no formal user interviews were conducted, the user stories were created based on the developers' experiences and observations as students and members of the university community, reflecting the needs and behaviors of the target users.
+
+3. **ChatGPT, OpenAI**: Assistance in structuring and drafting the documentation and providing guidance on the development of the project.
+
+4. **Java Documentation**: Oracle’s official documentation on Java programming language, providing the necessary resources and guidelines for the development of the project. [Link](https://docs.oracle.com/en/java/)
+
+5. **Spring Boot Documentation**: Official documentation of the Spring Boot framework, explaining how to build and deploy Java-based applications efficiently. [Link](https://spring.io/projects/spring-boot)
+
+6. **IntelliJ IDEA Documentation**: Official documentation for IntelliJ IDEA, the integrated development environment used in the project. [Link](https://www.jetbrains.com/idea/documentation/)
+
+7. **Visual Studio Code Documentation**: Official documentation for Visual Studio Code, used for certain components of the project. [Link](https://code.visualstudio.com/docs)
+
+8. **Brainitnews**: An article discussing the role of AI chatbots in advancing universal healthcare in Colombia, which highlights their potential to improve patient care and healthcare service delivery. [Link](https://brainitnews.com/chatbots-con-ia-para-impulsar-la-salud-universal-en-colombia/)
+
+9. **Trendtic**: A forum exploring how AI-powered chatbots are transforming patient care in Colombia, showcasing the country’s efforts to integrate this technology into healthcare services. [Link](https://www.trendtic.cl/2024/06/colombia-chatbots-con-ia-los-nuevos-transformadores-de-la-atencion-a-los-pacientes/)
+
 
 ## 3. Specific requirements
 ### 3.1 External interfaces
