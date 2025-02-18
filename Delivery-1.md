@@ -29,8 +29,9 @@ Vital IA is a digital tool designed to optimize medical processes between patien
 ### 1.2 Scope
 
 **Includes:**
+* profile information and creation: The users will be able to create an account with their e-mail and password that they can use to login in any device.
 
-* Automation of medical appointment management: Development of an AI-based chatbot that allows users to schedule, cancel, and reschedule medical appointments automatically.
+* Optimization of medical appointment management: allows users to schedule, cancel, and reschedule medical appointments.
 
 * Medication finder and price comparison: The system will provide information on nearby pharmacies where users can purchase prescribed medications and compare prices.
 
@@ -40,7 +41,7 @@ Vital IA is a digital tool designed to optimize medical processes between patien
 
 * Medical appointment rescheduling notifications: Users will receive alerts when an appointment is canceled and can decide whether to take the available slot.
 
-* Medical test result access: Users can view, upload, and share their test results directly to the system.
+* Medical test result access: Users can view, upload, download and share their test results directly to the system.
 
 * Medical service rating system: After each medical appointment, users will receive a satisfaction survey to evaluate the service and contribute to its improvement.
 
@@ -54,7 +55,11 @@ Vital IA is a digital tool designed to optimize medical processes between patien
 
 * Integration with external healthcare systems: The project will not include integration with healthcare systems outside Universidad EAFIT.
 
-* Development of a mobile application: The system will be available only as a web interface; a mobile app will not be developed in this phase of the project.
+* Development of a mobile application (for now) : The system will be available only as a web interface; a mobile app will not be developed in this phase of the project.
+
+* Caretaker acces to patients information: Caretakers won´t have acces to the system to look for patient´s information.
+
+* multiple languages: VitalIA only support spanish 
 
 
 
@@ -62,15 +67,59 @@ Vital IA is a digital tool designed to optimize medical processes between patien
 
 #### 1.3.1 Product perspective
 
-Vital IA is an initiative that seeks future integration with Universidad EAFIT's existing medical appointment management system, allowing process automation and minimizing human errors. This system is positioned as a user service tool, offering a smoother and more efficient experience. Through artificial intelligence, Vital IA facilitates patient interaction, improving appointment availability and reducing waiting times. Future expansions may include additional healthcare services within the university.
+Vital IA is an initiative that seeks future integration with medical services. This system is positioned as an user service tool, offering a smoother and more efficient experience. Vital IA facilitates patient interaction, improving appointment availability and reducing waiting times. Future expansions may include additional healthcare services within the university.
 
-#### 1.3.2 Product functions
+### System interfaces
+**Healthcare Management Systems:** Integrates with centralized medical records and hospital management platforms to synchronize appointment data and patient information.
 
-* Chatbot-based medical appointment scheduling, rescheduling, and cancellation.
+**- Pharmacy information through google:** Interfaces with Google's Custom Search API to retrieve real-time medication pricing and availability information from online sources. The system submits structured queries to Google, extracts relevant data from pharmacy listings, and compares the results to provide users with a direct link to the best available option.
+
+**- Third-Party Notification Services:** Works with SMS and email APIs to send appointment confirmations, medication reminders, and other alerts.
+
+### User interfaces
+**Patient Dashboard:** Provides an intuitive interface for managing appointments, tracking medication inventory, and uploading medical documents.
+
+**Web site:** Ensures patients can interact with the system on the go via mobile and desktop friendly designs.
+
+**Document Viewer:** Allows users to view, download, and share medical test results and other records.
+
+**Calendar Viewer:** Allows users to view their appointments and medication schedules and inventory.
+
+### Hardware interfaces
+**Desktop and Laptops:** For detailed management and review of health information by patients and administrative staff.
+**Mobile Devices:** For smartphones and tablets to facilitate easy access to appointment scheduling and notifications.
+
+### Software interfaces
+**Web Browsers:** Compatible with major browsers such as Chrome, Firefox, and Safari for access via web applications.
+
+**Cloud-based Databases:** Utilizes cloud storage solutions for secure management of patient data, appointment records, and medical documents.
+
+### Communications interfaces
+**HTTPS Protocols:** Guarantees secure data transmission between the platform and its users.
+
+**Email and SMS Gateways:** Facilitates the delivery of notifications, reminders, and confirmations to patients.
+
+### Memory
+**Patient Data:** Stores user profiles, appointment histories, and medication logs in a secure environment.
+
+**Document Storage:** Accommodates various file formats (e.g., PDF, JPG, PNG) for medical records with optimized data retrieval processes.
+
+### Operations
+**24/7 Availability:** Ensures that patients can access the platform at any time, with redundant systems and disaster recovery measures in place.
+
+**Automated Maintenance:** Incorporates regular data backups and system updates to maintain optimal performance without disrupting user experience.
+
+### Site adaptation requirements
+**Customizable Integration:** Can be configured to work with various healthcare infrastructures, allowing for smooth adaptation to new sites, such as different departments within a university or affiliated healthcare centers.
+
+
+### 1.3.2 Product functions
+
+* Medical appointment scheduling, rescheduling, and cancellation.
 
 * Automatic notifications for appointment confirmations, reminders, and cancellations.
 
-* AI-powered medication finder with pharmacy comparisons.
+* Medication finder with pharmacy comparisons.
 
 * Medication intake reminders and inventory tracking.
 
@@ -80,32 +129,50 @@ Vital IA is an initiative that seeks future integration with Universidad EAFIT's
 
 * Document management system for storing medical records, prescriptions, and test results.
 
-#### 1.3.3 User characteristics
+### 1.3.3 User characteristics
 
 * Students, faculty, and administrative staff of Universidad EAFIT: Primary users who require medical appointment scheduling and health-related services.
 
 * Patients with prescribed medication: Users who need reminders and inventory tracking for their treatments.
 
-* Individuals needing medical document management: Users who want to store and access their medical records easily.
-
-* Users with accessibility needs: The system will include usability features to assist those with reduced mobility or difficulty typing.
-
+* Individuals wanting medical document management: Users who want to store and access their medical records easily.
 
 
 
 #### 1.3.4 Limitations
 
-* Technical and operational limitations:*
+**a) Regulatory Policies:**
+Vital IA must comply with Colombian regulations such as Law 1581 of 2012 on Data Protection and other relevant national standards. This restricts how patient data can be collected, stored, and processed, imposing strict requirements on privacy and security measures.
 
-* Dependency on internet connection: The system requires a stable internet connection to function properly. In case of network interruptions, the platform will not be available for appointment management or reminders.
+**b) Hardware Limitations:**
+The system is expected to run on standard web-enabled devices and local server hardware. However, local infrastructure challenges—such as variable internet bandwidth and occasional power fluctuations—may limit the system's ability to consistently provide real-time data, especially during peak usage.
 
-* Scalability limitations: The implementation of Vital IA is focused on the healthcare services of Universidad EAFIT and is not designed to be scaled to an institutional level or to integrate other healthcare services in this phase.
+**c) Interfaces to Other Applications:**
+Vital IA needs to integrate with external applications like healthcare management systems and the Google Custom Search API. These predefined interfaces and data exchange protocols constrain the system design, as the platform must adhere to established standards and formats to ensure interoperability.
 
-* Limited chatbot capabilities: Although the chatbot is AI-based, its interaction capacity is restricted to a specific set of tasks (scheduling appointments, sending reminders, etc.) and cannot perform complex tasks outside of these limits.
+**d) Parallel Operation:**
+The platform must support simultaneous user sessions and concurrent processing of multiple queries. This requirement limits design options by mandating robust architecture and frameworks capable of managing parallel operations without compromising data integrity or performance.
 
-* Not available on mobile devices: In this phase, the system is limited to a web platform, with no mobile application available for users.
+**e) Audit Functions:**
+Robust audit trails are necessary to monitor user activity and system events for security and compliance purposes under Colombian regulatory standards. This requirement limits design choices, as it necessitates the implementation of secure logging mechanisms and regular audit capabilities.
 
-* Data integration restrictions: The system will not have the ability to integrate with external healthcare systems or databases outside the services provided by Universidad EAFIT.
+**f) Control Functions:**
+Critical control functions—such as appointment scheduling, medication tracking, and alert generation—must operate with high precision. These control mechanisms impose strict requirements on system behavior and error handling, limiting flexibility in design and implementation.
+
+**g) Signal Handshake Protocols:**
+If any internal or external components require low-level signal handshaking (for example, in certain hardware integrations), the system must adhere to specific protocols (like XON-XOFF or ACK-NACK). Although this is less common in a web-based application, it can limit the design if such interfaces are required.
+
+**h) Quality Requirements:**
+Vital IA must meet high standards for reliability, availability, and performance. Given the critical nature of healthcare services in Colombia, the system is required to implement redundant systems, rigorous testing, and real-time monitoring, all of which restrict cost-saving measures that might compromise quality.
+
+**i) Criticality of the Application:**
+As a healthcare platform, Vital IA is considered critical for patient care. Any failure or downtime directly impacts users, which forces the supplier to prioritize robust, high-availability solutions and comprehensive disaster recovery strategies, limiting design flexibility.
+
+**j) Safety and Security Considerations:**
+The system must ensure strong protection of sensitive patient data through encryption, secure authentication, and compliance with Colombian cybersecurity standards. These requirements limit design options by necessitating continuous security updates and adherence to strict safety protocols.
+
+**k) Physical/Mental Considerations:**
+Vital IA must be accessible to users with varying physical abilities and cognitive skills. This means the user interface must follow established accessibility standards, such as WCAG, to accommodate diverse user needs. These considerations restrict the supplier to design solutions that minimize cognitive load and support users with disabilities.
 
 
 
@@ -149,7 +216,7 @@ Vital IA is an initiative that seeks future integration with Universidad EAFIT's
 ## 3. Specific requirements
 ### 3.1 External interfaces
 ### Medication Finder API 
-It allows users to locate pharmacies where they can purchase prescribed medications by manually entering the drug name or uploading a medical prescription. The system processes this input and retrieves a list of pharmacies, displaying essential details such as contact information, location, and real-time pricing, ensuring accuracy through continuous database updates. The input data originates from user entries or scanned prescription documents, while the output is structured in JSON format, making it compatible with other modules. The search function ensures results are retrieved within milliseconds, with location-based filtering optimizing response times. This API integrates with the Document Scanning feature to extract prescription details and with the Medication Inventory Management system to suggest refills when stock is low. Users receive a confirmation message upon successful retrieval, while an error message appears if no pharmacies are found.
+It allows users to locate pharmacies where they can purchase prescribed medications by manually entering the drug name or uploading a medical prescription. The system processes this input and retrieves a link to the pharmacy offering the best option, also display essential details such as contact information and location. The input data originates from user entries or scanned prescription documents, while the output is structured in JSON format, making it compatible with other modules. The search function ensures results are retrieved within milliseconds, with location-based filtering optimizing response times. This API integrates with the Document Scanning feature to extract prescription details and with the Medication Inventory Management system to suggest refills when stock is low. Users receive a confirmation message upon successful retrieval, while an error message appears if no pharmacies are found.
 
 ### The Medication Inventory Management API 
 It enables users to monitor their available medications by entering data manually or syncing with the Medication Reminder System. Each logged medication intake updates the inventory in real time, ensuring users receive notifications three days before a medication runs out. The input includes user-reported stock levels, scanned prescription data, and automatic updates from medication reminders, while the output consists of inventory details such as medication name, remaining quantity, and estimated depletion date. Information is presented in JSON format, ensuring compatibility with other modules. Notifications follow a predefined schedule, triggering alerts before critical stock levels are reached. If a medication supply is low, the system generates an automatic notification, while an error message is displayed if data is insufficient. This feature is integrated with the Medication Reminder System to update stock automatically, with the Medication Finder to locate pharmacies for restocking, and with Document Storing to save prescription records for better tracking.
@@ -162,6 +229,7 @@ Ensures users take their prescribed medications on time by sending push notifica
 
 ### The Medical Document Storage API 
 Allows users to upload and categorize medical records such as prescriptions, test results, and reports. It supports multiple file formats, including PDF, JPG, and PNG, ensuring immediate retrieval while managing file sizes within predefined limits. The input consists of user-uploaded documents, categorized based on extracted metadata, while the output includes document storage confirmations and retrieval success messages. Integration with the Medical Appointment Scheduler ensures users receive document reminders linked to their appointments. If an upload is successful, a confirmation message is displayed; otherwise, an error notification appears. The system organizes documents chronologically and by category, optimizing searchability for the user.
+
 ### The Test Results Access API 
 Allows users to quickly access their saved medical test results, ensuring they can review them whenever needed. The system enables users to view previously saved test results within the application, maintaining an organized structure based on date and type to facilitate quick searches. Additionally, users have the option to download or share their test results securely.
 The input consists of test results stored by the user, while the output is the structured presentation of these results within the app interface. Users can search for specific test results by filtering them based on date or type, enhancing accessibility.
