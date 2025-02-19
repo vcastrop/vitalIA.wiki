@@ -311,6 +311,20 @@ The system shall log all critical user actions—such as scheduling, canceling, 
 
 
 ### 3.4 Performance requirements
+**PR01 – Response Time:**
+Vital IA shall respond to any user query—sush as medication search or appointment scheduling requests—in less than 2 seconds under normal operating conditions. This requirement is measurable and ensures a real-time user experience.
+
+**PR02 – Concurrent User Support:**
+The system shall support a maximum of 50 simultaneous user session without serious or significant problems. This requirement guarantees that during peak hours, all users experience consistent functionality and responsiveness.
+
+**PR03 – Data Processing Throughput:**
+Vital IA shall be capable of processing at least 50 transactions per minute—this includes medication search requests, appointment updates, and notifications—under peak load conditions. This throughput requirement ensures timely processing and system responsiveness even during high demand.
+
+**PR04 – External API Response Time:**
+When performing external API calls, such as querying the Google Custom Search API for medication data, the system shall complete these requests within an average of 5 seconds. This performance metric is important for providing up-to-date pricing and availability information without delay.
+
+**PR05 – System Availability:**
+Vital IA should process appointment bookings or cancellations within 30 seconds. This requirement ensures smooth customer interactions
 
 
 ### 3.5 Logical database requirements
