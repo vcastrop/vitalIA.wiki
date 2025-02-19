@@ -308,11 +308,11 @@ The system shall log all critical user actions—such as scheduling, canceling, 
 
 
 ### 3.3 Usability Requirements
-* **- A new user should be able to perform a basic operation within 5 minutes of first use.**
-* **- The system should allow users to complete common tasks in three or fewer steps.**
-* **- Returning users should be able to resume operations without re-reading documentation.**
-* **- User surveys should indicate at least an 80% satisfaction rate.**
-* **- The application must be fully functional on both mobile and desktop browsers.**
+*  A new user should be able to perform a basic operation within 5 minutes of first use.
+*  The system should allow users to complete common tasks in three or fewer steps.
+*  Returning users should be able to resume operations without re-reading documentation.
+*  User surveys should indicate at least an 80% satisfaction rate.
+*  The application must be fully functional on both mobile and desktop browsers.
 
 
 ### 3.4 Performance requirements
