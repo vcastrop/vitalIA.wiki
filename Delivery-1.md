@@ -307,6 +307,7 @@ The system shall allow a user to view and update personal information, including
 The system shall log all critical user actions—such as scheduling, canceling, or rescheduling appointments, uploading documents, and recording medication intake—thereby enabling traceability and auditability. This requirement is necessary for ensuring security and facilitating incident resolution, and will be verified by inspecting the activity logs maintained by the system.
 
 
+
 ### 3.3 Usability Requirements
 
 
