@@ -372,12 +372,14 @@ The database will log system activity, including audit logs that record log IDs,
 - Maintaining a well-structured backlog with clear priorities
 - Encouraging open communication between team members
 - Using GitHub for version control and keeping commits well-documented.
+
 **What should we start doing?**
 - short brainstorming sessions on the meetings
 - Dividing tasks based on each member’s strengths while still allowing learning opportunities.
 - Reviewing each other’s code to maintain quality and catch errors early.
 - Keeping track of sprint goals and deadlines to avoid last-minute stress.
 - Conducting mid-sprint check-ins to ensure we’re on track before the sprint review.
+
 **What should we stop doing?**
 - Leaving documentation for the last minute—it should be updated continuously.
 - Overloading a single person with too many responsibilities.
