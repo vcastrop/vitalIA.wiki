@@ -336,6 +336,26 @@ Vital IA should process appointment bookings or cancellations within 30 seconds.
 
 ### 3.5 Logical database requirements
 
+**LDR01 (FR01, FR02, FR03): Patient Account Information**
+
+The database will store patient account information, including unique patient IDs, encrypted passwords, email addresses, usernames, and account creation dates. This information is accessed frequently during user authentication and profile management. The system enforces integrity constraints by requiring unique IDs, valid email formats, and non-null essential fields, and patient records will be retained for at least 5 years.
+
+**LDR02 (FR04, FR05, FR06, FR07): Appointment Records**
+
+The database will manage appointment data by recording appointment IDs, patient IDs, appointment dates, times, service types, statuses (such as scheduled, canceled, or rescheduled), and creation timestamps. These records are updated and queried frequently during scheduling and modifications. Integrity constraints ensure that appointment IDs are unique, dates are valid and in the future when scheduled, and key fields are non-null. Appointment records will be maintained for a minimum of 5 years after the appointment date.
+
+**LDR03 (FR08, FR09, FR10, FR11, FR12): Medication and Pharmacy Data**
+
+The database will store medication-related information, including medication names, dosage details, current inventory levels, refill alerts, and pricing/availability data retrieved from the Google Custom Search API. This data is accessed regularly for medication searches and inventory updates. Integrity constraints will enforce valid numerical ranges (e.g., no negative values) and proper relationships where applicable. Medication records, including external pricing data, will be retained for at least 5 years.
+
+**LDR04 (FR13, FR14, FR15, FR16): Medical Document Metadata**
+
+The database will store metadata for uploaded medical documents such as document IDs, patient IDs, document types (e.g., prescription, test result, report), upload dates, file formats, and file sizes (with a maximum of 5 MB per file). These records support efficient categorization and retrieval of documents. The system will enforce uniqueness of document IDs and non-null constraints on critical metadata, with records retained for a minimum of 5 years from the date of upload.
+
+**LDR05 (FR17, FR18, FR20): Audit Logs and System Activity**
+
+The database will log system activity, including audit logs that record log IDs, patient IDs, action types (such as appointment booking, document upload, medication updates), timestamps, and supplementary metadata like IP addresses or session IDs. These logs are generated continuously and must be quickly queryable, with integrity constraints ensuring unique log entries and chronological accuracy. Audit logs will be retained for at least 3 years to support regulatory and troubleshooting needs.
+
 
 ### 3.6 Design constraints
 
