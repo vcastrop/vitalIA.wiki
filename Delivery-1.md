@@ -358,6 +358,16 @@ The database will log system activity, including audit logs that record log IDs,
 
 
 ### 3.6 Design constraints
+- Data Privacy laws: The system must comply with [Ley 1581 de 2012 and Decreto 1377 de 2013](https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=53646), which regulate the handling of personal data in Colombia.
+- Healthcare Regulations: If the system interacts with medical data, it must align with [Resolución 1995 de 1999](https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=16737), which sets standards for electronic medical records in Colombia.
+- Internet Access Limitations: Some users may have limited or unstable internet connections, so the system should be optimized for low-bandwidth environments.
+- Spanish Language: The interface must be 100% in Spanish, using clear and culturally appropriate terminology.
+- Efficient Use of Resources: Since the project has limited computing resources, the system should be lightweight and optimized for efficient database queries and API calls.
+- Scalability for Growth: The system should be designed to handle an increasing number of users as it expands its digital services.
+- User Authentication: Must include secure login mechanisms
+- Data Encryption: All sensitive user data must be encrypted both in transit and at rest to prevent security breaches.
+- Limited Development Time: Since this is a university project, the timeline is constrained by academic schedules, making efficient planning and task distribution critical.
+- Open Source or Free Technologies: To reduce costs, the project should prioritize open-source frameworks
 
 ## 4. Video
 [video link](https://youtu.be/FHYfdTBhO2w?si=M9a18WUe4ktkSV4i)
