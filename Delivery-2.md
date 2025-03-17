@@ -23,6 +23,7 @@
 ---
 
 ## 3. Data Model
+![image](https://github.com/user-attachments/assets/265d6117-b438-4878-b7cc-9849f9cde0f7)
 
 --- 
 
