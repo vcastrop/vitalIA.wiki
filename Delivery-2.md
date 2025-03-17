@@ -81,8 +81,12 @@
 
 **Thomas Buitrago**
 - What did you do last week?
+I worked on defining the project scope, setting up the development environment, and outlining the core functionalities. I also conducted initial research on user needs and collected relevant documentation.
 - What are you going to do this week?
+I plan to finalize the database schema and create a basic backend structure. I will also start working on the logic for the application.
 - Are there any obstacles in the way?
+Yes, I had some difficulties deciding on the best database structure for the project. Additionally, I was unsure about which frontend framework to use, so I had to spend extra time evaluating different options like bootstrap or react.
+
 
 **Kevin Emmanuel Pabon**
 - What did you do last week?
@@ -137,8 +141,12 @@
 
 **Thomas Buitrago**
 - What did you do last week?
+I completed the initial database design and implemented a simple authentication system to register and login. Additionally, I finalized the choice of the frontend framework and started building the first UI components.
 - What are you going to do this week?
+I plan to integrate the frontend with the backend and start implementing the core features of the application. I will also begin testing the authentication system to ensure its functionality and security.
 - Are there any obstacles in the way?
+Not too many, but I am still adjusting to working with the chosen frontend framework. Some components are more complex than expected, and I had to spend extra time learning how to integrate them properly.
+
 
 **Kevin Emmanuel Pabon**
 - What did you do last week?
@@ -193,8 +201,11 @@
 
 **Thomas Buitrago**
 - What did you do last week?
+I worked on the product functions, user characteristics, usability requirements, and performance requirements for the first deliverable. I also started connecting the frontend and backend components.
 - What are you going to do this week?
+I’m planning on organizing the assignments for the week on Planner. I will also practice the pitch for the presentation and finalize the details for the deliverable. Additionally, I will start working on the web app development.
 - Are there any obstacles in the way?
+Not really, compared to last week, I have had fewer doubts. However, I am still considering performance requirements and timing. Due to functional requirements fixes, I am unsure if the structure of the performance requirements is correct.
 
 **Kevin Emmanuel Pabon**
 - What did you do last week?
