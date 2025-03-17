@@ -226,13 +226,16 @@ Not really, compared to last week, I have had fewer doubts. However, I am still 
 ### 6.2 Sprint Retrospective 
 
 - What should we continue to do?
-    - Maintaining good communication, collaborating effectively, and solving issues quickly.
+    - Maintaining good communication, collaborating effectively, and solving issues quickly. 
     - We should continue collaborating closely, sharing progress regularly, and maintaining clear documentation to keep everyone aligned.
+    - Regular team check-ins and progress tracking to stay aligned with goals.
 
 - What should we start doing?
     - Documenting progress more clearly and setting smaller, more manageable goals.
     - We should start setting clearer priorities and deadlines to improve efficiency and avoid last-minute rushes.
+    - Optimizing performance considerations earlier instead of addressing them later.
 
 - What should we stop doing?
     - Delaying feedback on issues and working on tasks without clear priorities.
     - We should stop delaying code reviews and feedback sessions, as they slow down progress and can lead to bigger issues later.
+    - Spending too much time on minor decisions instead of moving forward with MVP features.
