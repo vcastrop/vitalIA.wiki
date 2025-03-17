@@ -62,8 +62,12 @@
 
 **Valentina Castro**
 - What did you do last week?
+    I worked on refining the project structure, making adjustments based on feedback, and ensuring better integration between 
+    different modules.
 - What are you going to do this week?
+    I will focus on optimizing the backend logic for the test result access system.
 - Are there any obstacles in the way?
+    Ensuring that the backend logic remains scalable and integrates well with future features.
 
 **Juan Pablo Corena**
 - What did you do last week?
@@ -128,8 +132,11 @@ Yes, I had some difficulties deciding on the best database structure for the pro
 
 **Valentina Castro**
 - What did you do last week?
+     I improved the backend logic for test result access, optimizing database queries and making the system more efficient.
 - What are you going to do this week?
+     This week, I will start fixing the errors of the database.
 - Are there any obstacles in the way?
+     Yes, but at the end it all worked.
 
 **Juan Pablo Corena**
 - What did you do last week?
@@ -193,8 +200,12 @@ Not too many, but I am still adjusting to working with the chosen frontend frame
 
 **Valentina Castro**
 - What did you do last week?
+     I implemented different levels of access to the system.
 - What are you going to do this week?
+     I will work on the design of the Test Results Access page. This includes improving its layout, making it visually clear and intuitive for users to view, download, and share their test results. I will also ensure that results are well-organized by date and type for easy 
+     access.
 - Are there any obstacles in the way?
+     Making sure the UI is both functional and aesthetically appealing, while maintaining a responsive design across different devices. Also, ensuring smooth integration with the existing authentication system.
 
 **Juan Pablo Corena**
 - What did you do last week?
