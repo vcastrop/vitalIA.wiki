@@ -24,28 +24,35 @@
 ### 1.2. Component Diagram
 ![Diagrama de componentes ](https://github.com/user-attachments/assets/bbe6f291-aa61-4fcd-8829-e32d8f20ded0)
 
-El siguiente diagrama de componentes representa la arquitectura lógica del sistema **VitalIA** al finalizar el Sprint 3. El objetivo principal del diagrama es mostrar los módulos principales del sistema, sus responsabilidades y cómo interactúan entre sí mediante interfaces bien definidas.
+The following component diagram represents the logical architecture of the VitalIA system at the end of Sprint 3. The main goal of the diagram is to show the core modules of the system, their responsibilities, and how they interact with each other through well-defined interfaces.
 
-**¿Qué representa el diagrama?**
+What does the diagram represent?
 
-Este diagrama refleja la **estructura modular** de VitalIA, basada en una arquitectura cliente-servidor:
+This diagram illustrates the modular structure of VitalIA, based on a client-server architecture:
 
-- **Frontend VitalIA-UI**: Construido con Django Templates (HTML, CSS, JS). Este módulo se comunica con el backend mediante llamadas HTTP a interfaces REST.
-- **Backend VitalIA**: Implementado en Django. Encargado de manejar la lógica de negocio, la integración con servicios externos y la persistencia de datos en la base de datos del sistema.
-- **Base de datos VitalIA**: Repositorio central donde se almacena información de usuarios, citas, documentos, recordatorios, resultados de exámenes y medicamentos.
-- **APIs externas**: El backend utiliza servicios externos como:
-  - `PharmacySearchAPI`, que se conecta a Google Custom Search para buscar farmacias.
-  - `NotificationServiceAPI`, que se conecta a servicios de Email/SMS para enviar recordatorios.
+Frontend VitalIA-UI: Built with Django Templates (HTML, CSS, JS). This module communicates with the backend via HTTP calls to REST interfaces.
 
-**Cambios realizados en el Sprint 3**
+Backend VitalIA: Implemented in Django. Responsible for handling business logic, integrating with external services, and managing data persistence in the system's database.
 
-- Se añadió una nueva **vista arquitectónica general** para clarificar la separación de capas y facilitar la comprensión del sistema completo.
-- Se incorporaron **descripciones textuales** por módulo para evitar interpretaciones erróneas.
-- Se mejoró la **notación UML**, asegurando el uso correcto de estereotipos (`<<interface>>`, `<<component>>`) y relaciones de dependencia.
+VitalIA Database: Central repository where user information, appointments, documents, reminders, exam results, and medications are stored.
 
-**Propósito**
+External APIs: The backend uses external services such as:
 
-Este diagrama busca facilitar la comprensión técnica del sistema, sirviendo como guía para desarrolladores, testers y demás miembros del equipo. Además, cumple con el requerimiento de mostrar cómo los componentes del sistema se integran entre sí, destacando la estructura interna y las dependencias clave.
+PharmacySearchAPI, which connects to Google Custom Search to look up pharmacies.
+
+NotificationServiceAPI, which connects to Email/SMS services to send reminders.
+
+Changes made in Sprint 3
+
+A new general architectural overview was added to clarify the separation of layers and to facilitate understanding of the entire system.
+
+Textual descriptions were added for each module to avoid misinterpretations.
+
+UML notation was improved, ensuring proper use of stereotypes (<<interface>>, <<component>>) and dependency relationships.
+
+Purpose
+
+This diagram aims to enhance the technical understanding of the system, serving as a guide for developers, testers, and other team members. Additionally, it fulfills the requirement of showing how system components are integrated, highlighting internal structure and key dependencies.
 
 
 
