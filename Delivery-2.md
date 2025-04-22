@@ -62,8 +62,12 @@
 
 **Valentina Castro**
 - What did you do last week?
+    I worked on refining the project structure, making adjustments based on feedback, and ensuring better integration between 
+    different modules.
 - What are you going to do this week?
+    I will focus on optimizing the backend logic for the test result access system.
 - Are there any obstacles in the way?
+    Ensuring that the backend logic remains scalable and integrates well with future features.
 
 **Juan Pablo Corena**
 - What did you do last week?
@@ -81,8 +85,17 @@
 
 **Thomas Buitrago**
 - What did you do last week?
+
+I worked on defining the project scope, setting up the development environment, and outlining the core functionalities. I also conducted initial research on user needs and collected relevant documentation.
+
 - What are you going to do this week?
+
+I plan to finalize the database schema and create a basic backend structure. I will also start working on the logic for the application.
+
 - Are there any obstacles in the way?
+
+Yes, I had some difficulties deciding on the best database structure for the project. Additionally, I was unsure about which frontend framework to use, so I had to spend extra time evaluating different options like bootstrap or react.
+
 
 **Kevin Emmanuel Pabon**
 - What did you do last week?
@@ -119,8 +132,11 @@
 
 **Valentina Castro**
 - What did you do last week?
+     I improved the backend logic for test result access, optimizing database queries and making the system more efficient.
 - What are you going to do this week?
+     This week, I will start fixing the errors of the database.
 - Are there any obstacles in the way?
+     Yes, but at the end it all worked.
 
 **Juan Pablo Corena**
 - What did you do last week?
@@ -137,8 +153,17 @@
 
 **Thomas Buitrago**
 - What did you do last week?
+
+I completed the initial database design and implemented a simple authentication system to register and login. Additionally, I finalized the choice of the frontend framework and started building the first UI components.
+
 - What are you going to do this week?
+
+I plan to integrate the frontend with the backend and start implementing the core features of the application. I will also begin testing the authentication system to ensure its functionality and security.
+
 - Are there any obstacles in the way?
+
+Not too many, but I am still adjusting to working with the chosen frontend framework. Some components are more complex than expected, and I had to spend extra time learning how to integrate them properly.
+
 
 **Kevin Emmanuel Pabon**
 - What did you do last week?
@@ -175,8 +200,12 @@
 
 **Valentina Castro**
 - What did you do last week?
+     I implemented different levels of access to the system.
 - What are you going to do this week?
+     I will work on the design of the Test Results Access page. This includes improving its layout, making it visually clear and intuitive for users to view, download, and share their test results. I will also ensure that results are well-organized by date and type for easy 
+     access.
 - Are there any obstacles in the way?
+     Making sure the UI is both functional and aesthetically appealing, while maintaining a responsive design across different devices. Also, ensuring smooth integration with the existing authentication system.
 
 **Juan Pablo Corena**
 - What did you do last week?
@@ -193,8 +222,16 @@
 
 **Thomas Buitrago**
 - What did you do last week?
+
+I worked on the product functions, user characteristics, usability requirements, and performance requirements for the first deliverable. I also started connecting the frontend and backend components.
+
 - What are you going to do this week?
+
+I’m planning on organizing the assignments for the week on Planner. I will also practice the pitch for the presentation and finalize the details for the deliverable. Additionally, I will start working on the web app development.
+
 - Are there any obstacles in the way?
+
+Not really, compared to last week, I have had fewer doubts. However, I am still considering performance requirements and timing. Due to functional requirements fixes, I am unsure if the structure of the performance requirements is correct.
 
 **Kevin Emmanuel Pabon**
 - What did you do last week?
@@ -215,13 +252,16 @@
 ### 6.2 Sprint Retrospective 
 
 - What should we continue to do?
-    - Maintaining good communication, collaborating effectively, and solving issues quickly.
+    - Maintaining good communication, collaborating effectively, and solving issues quickly. 
     - We should continue collaborating closely, sharing progress regularly, and maintaining clear documentation to keep everyone aligned.
+    - Regular team check-ins and progress tracking to stay aligned with goals.
 
 - What should we start doing?
     - Documenting progress more clearly and setting smaller, more manageable goals.
     - We should start setting clearer priorities and deadlines to improve efficiency and avoid last-minute rushes.
+    - Optimizing performance considerations earlier instead of addressing them later.
 
 - What should we stop doing?
     - Delaying feedback on issues and working on tasks without clear priorities.
     - We should stop delaying code reviews and feedback sessions, as they slow down progress and can lead to bigger issues later.
+    - Spending too much time on minor decisions instead of moving forward with MVP features.
