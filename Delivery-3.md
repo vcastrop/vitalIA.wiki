@@ -280,3 +280,9 @@ After completing the sprint, the team conducted a retrospective to evaluate the 
 ###  Summary
 This sprint highlighted the importance of maintaining a consistent user interface, focusing on user-centric features like authentication and personalized views. However, challenges in coordination emphasized the need for better communication and structured collaboration moving forward.
 
+
+
+
+## 5. Format for Acceptance and Usability 
+
+
