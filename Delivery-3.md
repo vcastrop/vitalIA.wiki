@@ -136,6 +136,7 @@ This model ensures scalability, security, and efficient data management by centr
 - What are you going to do this week?
 
 - Are there any obstacles in the way?
+
 **Juan Pablo Corena**
 - What did you do last week?
 
@@ -186,6 +187,7 @@ This model ensures scalability, security, and efficient data management by centr
 - What are you going to do this week?
 
 - Are there any obstacles in the way?
+
 **Juan Pablo Corena**
 - What did you do last week?
 
