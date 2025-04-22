@@ -1,0 +1,258 @@
+# Deliverable 2
+
+## Tabla de Contenidos
+- [1. Architecture & Data](#1-architecture--data)
+  - [1.1. Deployment Diagram](#11-deployment-diagram)
+  - [1.2. Component Diagram](#12-component-diagram)
+  - [1.3.Data Model](#13data-model)
+- [2. Corporate Image](#2-corporate-image)
+- [3. Repository](#3-repository)
+- [4. Project Management](#4-project-management)
+    - [4.1. Backlog](#41-backlog)
+    - [4.2. Weekly Meetings](#42-weekly-meetings)
+    - [4.3. Retrospective](#43-retrospective)
+- [Format for Acceptance and Usability ](#5-format-for-acceptance-and-usability-)
+---
+
+## 1. Architecture & Data
+
+### 1.1. Deployment Diagram
+
+
+
+### 1.2. Component Diagram
+
+
+
+### 1.3.Data Model
+The following diagram represents the updated data model for the VitalIA application. This model integrates key entities to support functionalities such as medical appointments, medication management, reminders, medical results, and document notifications. 
+
+A major improvement in this iteration is the **implementation of user-based data management**, ensuring that all records are associated with the authenticated user.
+
+Key Changes from Previous Version
+- **User Association:**
+Most entities now include a relationship with the User model (ForeignKey or OneToOneField), allowing personalized data handling for each logged-in user.
+
+- **Reminder & Document Management:**
+The Reminder and Documento models were enhanced to properly link reminders with required documents. Document confirmation workflows were implemented based on user interaction.
+
+-  **Reminders:**
+A dedicated MedicationReminder model was added to manage personalized medication schedules for users.
+
+- **Dynamic Medical Appointments:**
+The Cita model now assigns appointments directly to users, enabling each user to view and manage their own medical appointments.
+
+- **Improved Stock Control:**
+The relationship between Medicamento, Farmacia, and StockMedicamento ensures accurate tracking of medicine availability across pharmacies.
+
+**Entities Overview**
+- **User:** Handles authentication and links all personal data.
+
+- **Reminder:** Manages appointment-related document reminders.
+
+- **Documento:** Tracks documents pending confirmation or already confirmed.
+
+- **MedicationReminder:** Schedules medication intake reminders.
+
+- **Cita, Doctor, Especialidad:** Structure for booking and managing medical appointments.
+
+- **Medicamento, Farmacia, StockMedicamento:** Controls medicine availability and pricing.
+
+- **MedicalResult:** Stores uploaded medical test results for each user.
+
+- **Paciente:** Extended profile information for users.
+
+This model ensures scalability, security, and efficient data management by centralizing user-specific operations.
+![datamodelEntrega3.png](datamodelEntrega3.png)
+
+
+
+## 2. Corporate Image
+
+
+
+## 3. Repository
+
+
+
+
+## 4. Project Management
+
+
+
+
+### 4.1. Backlog
+
+
+
+
+### 4.2. Weekly Meetings
+
+### 07 - April - 2025
+
+---
+
+**Isabella Idarraga**
+- What did you do last week?
+
+  I worked on improving the user interface by translating the navigation bar and key components of the platform into Spanish to enhance usability. I also started setting up the user authentication system (login and registration).
+
+- What are you going to do this week?
+
+  I will complete the authentication process and begin developing the feature to allow users to view their scheduled medical appointments.
+
+- Are there any obstacles in the way?
+
+  Minor challenges ensuring that the translated UI remains consistent across all modules.
+
+**Valentina Castro**
+- What did you do last week?
+
+- What are you going to do this week?
+
+- Are there any obstacles in the way?
+**Juan Pablo Corena**
+- What did you do last week?
+
+- What are you going to do this week?
+
+- Are there any obstacles in the way?
+
+
+**Thomas Buitrago**
+- What did you do last week?
+
+- What are you going to do this week?
+
+- Are there any obstacles in the way?
+
+
+**Kevin Emmanuel Pabon**
+- What did you do last week?
+
+- What are you going to do this week?
+
+- Are there any obstacles in the way?
+
+
+
+---
+
+### 14 - April - 2025
+
+---
+
+**Isabella Idarraga**
+- What did you do last week?
+
+  I finalized the implementation of the user authentication system, including secure login, registration, and logout functionalities. Additionally, I refined the navigation bar to ensure it is responsive and fully adapted to Spanish.
+
+- What are you going to do this week?
+
+  I will focus on developing the functionality for users to view their booked medical appointments, filtering them based on the authenticated user.
+
+- Are there any obstacles in the way?
+
+   Integrating the appointment view feature with existing data models required some adjustments to ensure proper user filtering.
+
+**Valentina Castro**
+- What did you do last week?
+
+- What are you going to do this week?
+
+- Are there any obstacles in the way?
+**Juan Pablo Corena**
+- What did you do last week?
+
+- What are you going to do this week?
+
+- Are there any obstacles in the way?
+
+
+**Thomas Buitrago**
+- What did you do last week?
+
+- What are you going to do this week?
+
+- Are there any obstacles in the way?
+
+
+**Kevin Emmanuel Pabon**
+- What did you do last week?
+
+- What are you going to do this week?
+
+- Are there any obstacles in the way?
+
+
+---
+
+### 21 - April - 2025
+
+---
+
+**Isabella Idarraga**
+- What did you do last week?
+
+   I successfully implemented the "View My Appointments" feature, allowing users to see their scheduled medical appointments dynamically. I also reviewed and adjusted some UI elements to maintain consistency throughout the platform.
+
+- What are you going to do this week?
+
+   Finalize testing of the functionalities I developed and assist the team in integrating remaining components before submission.
+
+- Are there any obstacles in the way?
+
+   Some delays were caused by the need to adjust incomplete features from other modules to ensure full platform integration.
+
+
+**Valentina Castro**
+- What did you do last week?
+
+- What are you going to do this week?
+
+- Are there any obstacles in the way?
+**Juan Pablo Corena**
+- What did you do last week?
+
+- What are you going to do this week?
+
+- Are there any obstacles in the way?
+
+
+**Thomas Buitrago**
+- What did you do last week?
+
+- What are you going to do this week?
+
+- Are there any obstacles in the way?
+
+
+**Kevin Emmanuel Pabon**
+- What did you do last week?
+
+- What are you going to do this week?
+
+- Are there any obstacles in the way?
+
+---
+
+
+
+### 4.3. Retrospective
+After completing the sprint, the team conducted a retrospective to evaluate the development process, identify strengths, and highlight areas for improvement.
+
+| **Category**    | **Details**                                                                                   |
+|-----------------|-----------------------------------------------------------------------------------------------|
+| **Keep Doing**  | - Maintaining clear UI/UX standards, including consistent language (Spanish).<br> - Implementing user-focused features such as authentication and personalized views.<br> - Using GitHub for version control and task tracking. |
+| **Start Doing** | - Improve team communication and coordination to ensure all members contribute effectively.<br> - Establish regular sync meetings to monitor progress and address issues early.<br> - Define clearer responsibilities to avoid last-minute integrations. |
+| **Stop Doing**  | - Avoid inconsistent coding practices across modules.<br> - Stop pushing unreviewed code directly to the main branch.<br> - Prevent delays caused by lack of clear task ownership. |
+
+---
+
+###  Summary
+This sprint highlighted the importance of maintaining a consistent user interface, focusing on user-centric features like authentication and personalized views. However, challenges in coordination emphasized the need for better communication and structured collaboration moving forward.
+
+
+
+
+## 5. Format for Acceptance and Usability 
