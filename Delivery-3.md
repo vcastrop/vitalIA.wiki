@@ -12,7 +12,7 @@
     - [4.1. Backlog](#41-backlog)
     - [4.2. Weekly Meetings](#42-weekly-meetings)
     - [4.3. Retrospective](#43-retrospective)
-- [Format for Acceptance and Usability ](#5-format-for-acceptance-and-usability-)
+- [5. Format for Acceptance and Usability ](#5-format-for-acceptance-and-usability-)
 ---
 
 ## 1. Architecture & Data
