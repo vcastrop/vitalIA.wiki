@@ -26,7 +26,7 @@
 
 El siguiente diagrama de componentes representa la arquitectura lógica del sistema **VitalIA** al finalizar el Sprint 3. El objetivo principal del diagrama es mostrar los módulos principales del sistema, sus responsabilidades y cómo interactúan entre sí mediante interfaces bien definidas.
 
-###  ¿Qué representa el diagrama?
+## ¿Qué representa el diagrama?
 
 Este diagrama refleja la **estructura modular** de VitalIA, basada en una arquitectura cliente-servidor:
 
@@ -37,13 +37,13 @@ Este diagrama refleja la **estructura modular** de VitalIA, basada en una arquit
   - `PharmacySearchAPI`, que se conecta a Google Custom Search para buscar farmacias.
   - `NotificationServiceAPI`, que se conecta a servicios de Email/SMS para enviar recordatorios.
 
-### Cambios realizados en el Sprint 3
+## Cambios realizados en el Sprint 3
 
 - Se añadió una nueva **vista arquitectónica general** para clarificar la separación de capas y facilitar la comprensión del sistema completo.
 - Se incorporaron **descripciones textuales** por módulo para evitar interpretaciones erróneas.
 - Se mejoró la **notación UML**, asegurando el uso correcto de estereotipos (`<<interface>>`, `<<component>>`) y relaciones de dependencia.
 
-### Propósito
+## Propósito
 
 Este diagrama busca facilitar la comprensión técnica del sistema, sirviendo como guía para desarrolladores, testers y demás miembros del equipo. Además, cumple con el requerimiento de mostrar cómo los componentes del sistema se integran entre sí, destacando la estructura interna y las dependencias clave.
 
