@@ -14,8 +14,12 @@
 
 
 # 1 Architecture & Data
+
+
 ## 1.1 Deployment Diagram
 ## 1.2 Component Diagram
+
+![Diagrama de componentes ](https://github.com/user-attachments/assets/bbe6f291-aa61-4fcd-8829-e32d8f20ded0)
 
 El siguiente diagrama de componentes representa la arquitectura lógica del sistema **VitalIA** al finalizar el Sprint 3. El objetivo principal del diagrama es mostrar los módulos principales del sistema, sus responsabilidades y cómo interactúan entre sí mediante interfaces bien definidas.
 
