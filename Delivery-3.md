@@ -155,10 +155,13 @@ This model ensures scalability, security, and efficient data management by centr
 
 **Kevin Emmanuel Pabon**
 - What did you do last week?
+This week i worked on improving the reminders sistem correcting errors in key functions also improving the frontend panel and interface with the corporate colors of vitalIA and making it more intuitive and user-friendly. 
 
 - What are you going to do this week?
+This week i would improve the reminders section applying AI integration in the manual reminders for the user and testing it. 
 
 - Are there any obstacles in the way?
+Learning about the AI integration.
 
 
 
@@ -206,10 +209,14 @@ This model ensures scalability, security, and efficient data management by centr
 
 **Kevin Emmanuel Pabon**
 - What did you do last week?
+Last week I worked on integrating AI for manual user reminders, offering document recommendations for the medical appointment, and automatically creating a description for the patient's reminder message.
 
 - What are you going to do this week?
 
+I will connect the list of document reminders that the patient creates so that the documents are saved by the system. When it comes time to confirm their documents, the system is efficient, and after receiving their document reminder, the patient only has to confirm the documents specified in the reminder.
+
 - Are there any obstacles in the way?
+Connecting the documents between documents reminder section and documents confirmation section.
 
 
 ---
@@ -258,11 +265,14 @@ This model ensures scalability, security, and efficient data management by centr
 
 **Kevin Emmanuel Pabon**
 - What did you do last week?
+Improve the style and connect the documents in the reminder section with the confirmation section to make the process faster and easier for the patient.
 
 - What are you going to do this week?
 
-- Are there any obstacles in the way?
+I will Fix bugs in the frontend between the two sections of the documents, improve the styles of colors, buttons, and the frontend in general, and connect my local development with the overall project and the progress of my colleagues.
 
+- Are there any obstacles in the way?
+Connect my local development with the overall project because the frontend advances dont show. 
 ---
 
 
