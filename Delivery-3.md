@@ -113,7 +113,7 @@ This model ensures scalability, security, and efficient data management by centr
 
 ### 4.2. Weekly Meetings
 
-### 07 - April - 2025
+**07 - April - 2025**
 
 ---
 
@@ -163,7 +163,7 @@ This model ensures scalability, security, and efficient data management by centr
 
 ---
 
-### 14 - April - 2025
+**14 - April - 2025**
 
 ---
 
@@ -212,7 +212,7 @@ This model ensures scalability, security, and efficient data management by centr
 
 ---
 
-### 21 - April - 2025
+**21 - April - 2025**
 
 ---
 
