@@ -155,10 +155,15 @@ This model ensures scalability, security, and efficient data management by centr
 **Thomas Buitrago**
 - What did you do last week?
 
+  I worked on the MedReminders funcionality, creating a calendar so the users can pick their start date and end date of their medication in a more intuitive and user-friendly way.
+
 - What are you going to do this week?
+
+  I am going to start working on connecting the reminders with a contact application of the user to notify them about the intake of their medications according to the reminders that they created.
 
 - Are there any obstacles in the way?
 
+  Knowing how the APIs for sending notifications via SMS or Email will take me some time researching, and it is going to be a challenge integrating the API with the whole funcionality.
 
 **Kevin Emmanuel Pabon**
 - What did you do last week?
