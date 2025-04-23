@@ -200,10 +200,13 @@ Learning about the AI integration.
 
 **Juan Pablo Corena**
 - What did you do last week?
+Improved front end issues in the section of medication finder to have harmony with the rest of the page, also I solved problems in the search for drugs in the search bar.
 
 - What are you going to do this week?
+Implement the use of libraries that allow that when the patient enters the name of a drug incorrectly, it will suggest names for the patient to choose the one he/she is looking for.
 
 - Are there any obstacles in the way?
+Solve the problem that no matter if the name is entered correctly or incorrectly, the suggestions always appear.
 
 
 **Thomas Buitrago**
