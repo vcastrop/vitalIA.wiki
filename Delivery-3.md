@@ -263,11 +263,13 @@ Connecting the documents between documents reminder section and documents confir
 
 **Valentina Castro**
 - What did you do last week?
+I worked on improving the frontend of the VitalIA homepage.
 
 - What are you going to do this week?
+I'm focusing on redesigning the Test Results page. The goal is to allow users to upload and view documents from the same interface. I will work on both the backend (model, view, and file handling logic) and frontend (form styling, document display layout) to ensure functionality and visual consistency with the rest of the platform. 
 
 - Are there any obstacles in the way?
-
+Ensuring uploaded files are properly handled and served via Django during development and deployment, managing version control with collaborators and preventing merge conflicts and coordinating between frontend changes and backend logic for displaying uploaded documents correctly.
 
 **Juan Pablo Corena**
 - What did you do last week?
