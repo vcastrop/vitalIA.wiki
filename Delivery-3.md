@@ -140,9 +140,15 @@ This model ensures scalability, security, and efficient data management by centr
 **Valentina Castro**
 - What did you do last week?
 
+I finalized the updated design of the homepage. I removed placeholder buttons, centered the content, and successfully integrated the project logo.
+
 - What are you going to do this week?
 
+The next step was to start redesigning the Test Results page, adding the ability to upload and view documents on the same screen.
+
 - Are there any obstacles in the way?
+
+I was concerned about properly displaying files after upload and about serving media files during development. Another minor issue was keeping styles consistent across different sections of the site.
 
 **Juan Pablo Corena**
 - What did you do last week?
@@ -199,9 +205,15 @@ Learning about the AI integration.
 **Valentina Castro**
 - What did you do last week?
 
+I began integrating the frontend of the VitalIA platform by setting up the initial structure of the homepage.
+
 - What are you going to do this week?
 
+ I planned to organize the static files and templates by creating a dedicated home directory for better structure.
+
 - Are there any obstacles in the way?
+
+One challenge was maintaining consistent static file paths across Django templates, especially when moving files into newly organized folders.
 
 **Juan Pablo Corena**
 - What did you do last week?
@@ -263,12 +275,15 @@ Connecting the documents between documents reminder section and documents confir
 
 **Valentina Castro**
 - What did you do last week?
+
 I worked on improving the frontend of the VitalIA homepage.
 
 - What are you going to do this week?
+
 I'm focusing on redesigning the Test Results page. The goal is to allow users to upload and view documents from the same interface. I will work on both the backend (model, view, and file handling logic) and frontend (form styling, document display layout) to ensure functionality and visual consistency with the rest of the platform. 
 
 - Are there any obstacles in the way?
+
 Ensuring uploaded files are properly handled and served via Django during development and deployment, managing version control with collaborators and preventing merge conflicts and coordinating between frontend changes and backend logic for displaying uploaded documents correctly.
 
 **Juan Pablo Corena**
