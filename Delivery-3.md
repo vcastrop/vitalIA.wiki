@@ -101,6 +101,10 @@ This model ensures scalability, security, and efficient data management by centr
 
 ## 2. Corporate Image
 
+**🩺 Project Name:** VitalIA  
+**💬 Slogan:** *Your healthcare assistant.*
+
+**🖼 Logo and Isotype:**
 
 
 ## 3. Repository
