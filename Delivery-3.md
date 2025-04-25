@@ -112,6 +112,7 @@ This model ensures scalability, security, and efficient data management by centr
 
 ![Logo estudio creativo gradiente y minimalista fucsia y negro  (1)](https://github.com/user-attachments/assets/f942d73e-0789-441d-bebe-cb790855e270)
 
+> The logo combines a stethoscope forming a heart with an ECG line inside, symbolizing health, technology, and care. The use of **light blue** evokes trust, innovation, and digital intelligence. The modern font highlights simplicity and accessibility, while the “IA” in blue reinforces the presence of artificial intelligence in the brand.
 
 ## 3. Repository
 
