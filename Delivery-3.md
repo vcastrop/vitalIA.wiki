@@ -352,4 +352,84 @@ This sprint highlighted the importance of maintaining a consistent user interfac
 
 ## 5. Format for Acceptance and Usability 
 
+### Purpose
+This section evaluates whether the VitalIA application meets the functional requirements (acceptance) and provides a user-friendly experience (usability) for its intended users.
+
+---
+
+### General Information
+
+| Item                 | Description                            |
+|----------------------|----------------------------------------|
+| **Application Name** | VitalIA                                |
+| **Version**          | 1.0                                    |
+| **Date**             | 2025-04-25                             |
+| **Evaluator(s)**     | Juan Pablo Corena (Product Owner),     |
+|                      | Thomas Buitrago Uribe (Scrum Master),  | 
+|                      | Isabella Idarraga (Devolopment Team),  | 
+|                      | Valentina Castro (Development Team),   | 
+|                      | Kevin Pavón (Development Team)         | 
+| **Participants**     | [e.g. Patients, Doctors, Testers]      |
+
+---
+
+### Acceptance Criteria Checklist
+
+| Requirement                                  | Met? (Yes/No) | Comments                        |
+|---------------------------------------------|---------------|----------------------------------|
+| Users can create medication reminders       | Yes           | Works with test data             |
+| Reminders are shown in a table              | Yes           | Clear display                    |
+| Days of the week selection for reminders    | Yes           | Simple UI                        |
+| Uploading medical documents                 | Yes           | Still under development          |
+| Sends email reminders via Mailgun           | No            | Missing the integration          |
+| Supports anonymous users                    | No            | Login required                   |
+| Supports anonymous users                    | Yes           | No login required                |
+
+---
+
+### Usability Evaluation (Nielsen’s Heuristics)
+
+| Heuristic                                  | Rating (1–5) | Comments                                 |
+|--------------------------------------------|--------------|-------------------------------------------|
+| Visibility of system status                | 4            | Feedback is clear after actions          |
+| Match between system and real world        | 5            | Uses health-related and familiar terms   |
+| User control and freedom                   | 5            | Users can delete and undo their reminders|
+| Consistency and standards                  | 4            | Bootstrap UI is consistent               |
+| Error prevention                           | 3            | No confirmation dialogs yet              |
+| Recognition rather than recall             | 4            | UI elements guide the user               |
+| Flexibility and efficiency of use          | 3            | Manual input; lacks shortcuts            |
+| Aesthetic and minimalist design            | 5            | Clean and user-friendly                  |
+| Help users recognize, diagnose, recover    | 2            | Errors are not clearly explained         |
+| Help and documentation                     | 3            | Minimal tooltips and documentation       |
+
+---
+
+### User Feedback Summary
+
+| User Type  | Feedback                                                                 |
+|------------|--------------------------------------------------------------------------|
+| Patient A  | “Very easy to use. I liked the reminder table.”                         |
+| Patient B  | “It would be helpful if I could edit a reminder without deleting it.”   |
+| Doctor     | “It would be nice to link reminders with prescriptions automatically.”  |
+
+---
+
+### Recommendations for Improvement
+
+- Add **edit** and **undo** functionalities for reminders.
+- Improve **error messages** with plain-language explanations.
+- Add **confirmation pop-ups** for deletions.
+- Include **tooltips** or a help section for new users.
+- Include the integration with **Mailgun** for reminders via email.
+
+---
+
+### Final Acceptance Decision
+
+> **Decision:**  
+> The application is **accepted with minor usability improvements recommended**. It is not ready yet for pilot testing with patients under supervision and continuous usability feedback until the recomendations are developed and included into the application.
+
+---
+
+*Last updated: 2025-04-25*
 
