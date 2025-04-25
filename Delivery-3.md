@@ -163,9 +163,15 @@ I was concerned about properly displaying files after upload and about serving m
 **Juan Pablo Corena**
 - What did you do last week?
 
+I worked on improving the front end of the drug search page, as well as fixing some bugs in it.
+
 - What are you going to do this week?
 
+I will work on the code so that when a user enters the wrong drug name, the page will make suggestions for drug names that are the same so that the search will be easier.
+
 - Are there any obstacles in the way?
+
+regardless of whether the user enters the name of the drug correctly or incorrectly, the site still makes the suggestion as if the user had misspelled it.
 
 
 **Thomas Buitrago**
