@@ -383,7 +383,10 @@ This section evaluates whether the VitalIA application meets the functional requ
 | Uploading medical documents                 | Yes           | Still under development          |
 | Sends email reminders via Mailgun           | No            | Missing the integration          |
 | Supports anonymous users                    | No            | Login required                   |
-| Supports anonymous users                    | Yes           | No login required                |
+| Users can register and login             | Yes           | User authentication fully implemented   |
+| Users can view their scheduled appointments | Yes        | Displays user-specific appointments     |
+| Interface available in Spanish           | Yes           | Navigation and key elements translated  |
+| Navbar improved for consistent UI           | Partial       | Unified style, but still adjusting across pages |
 
 ---
 
