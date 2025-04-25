@@ -155,15 +155,15 @@ This model ensures scalability, security, and efficient data management by centr
 **Thomas Buitrago**
 - What did you do last week?
 
-  I worked on the MedReminders funcionality, creating a calendar so the users can pick their start date and end date of their medication in a more intuitive and user-friendly way.
+  I worked improving the MedReminders form with the database to connect the funcionality with the whole app avoiding conflicts with other funcionalities.
 
 - What are you going to do this week?
 
-  I am going to start working on connecting the reminders with a contact application of the user to notify them about the intake of their medications according to the reminders that they created.
+  I am planning to improve the styles of the form to create reminders in an easier and user-friendly way, along with the list of the reminders created.
 
 - Are there any obstacles in the way?
 
-  Knowing how the APIs for sending notifications via SMS or Email will take me some time researching, and it is going to be a challenge integrating the API with the whole funcionality.
+  For now just organizing my time to accomplish the goals and to finish the tasks on time I has been challenging.
 
 **Kevin Emmanuel Pabon**
 - What did you do last week?
@@ -217,9 +217,16 @@ Solve the problem that no matter if the name is entered correctly or incorrectly
 **Thomas Buitrago**
 - What did you do last week?
 
+  I stared searching for APIs connect the app with the user email address to send notifications about their Medication Reminders. Also I worked improving the styles of the page.
+
 - What are you going to do this week?
 
+  I worked on the MedReminders funcionality, creating a calendar so the users can pick their start date and end date of their medication in a more intuitive and user-friendly way.
+
+
 - Are there any obstacles in the way?
+
+  Knowing how the APIs for sending notifications via SMS or Email will take me some time researching, and it is going to be a challenge integrating the API with the whole funcionality.
 
 
 **Kevin Emmanuel Pabon**
@@ -273,10 +280,15 @@ Connecting the documents between documents reminder section and documents confir
 **Thomas Buitrago**
 - What did you do last week?
 
+  I improved the MedReminders style form, creating a calendar to pick the start and end date of each reminder. Also a trash can sign next to each reminder created, to delete the reminder whenever the user wants to.
+
 - What are you going to do this week?
+
+  I am planning to research the Mailgun API to connect the app with the user email address to send them notifications about their reminders via email.
 
 - Are there any obstacles in the way?
 
+  Finding a free API to for email messaging was kind of tough, but besides that everything is running well for now.
 
 **Kevin Emmanuel Pabon**
 - What did you do last week?
