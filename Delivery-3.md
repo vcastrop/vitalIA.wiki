@@ -116,6 +116,7 @@ This model ensures scalability, security, and efficient data management by centr
 
 ## 3. Repository
 
+[link repositorio](https://github.com/vcastrop/vitalIA/tree/main/django)
 
 
 
@@ -123,8 +124,6 @@ This model ensures scalability, security, and efficient data management by centr
 
 
 
-
-### 4.1. Backlog
 
 
 
