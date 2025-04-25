@@ -18,7 +18,52 @@
 ## 1. Architecture & Data
 
 ### 1.1. Deployment Diagram
+![image](https://github.com/user-attachments/assets/5729e602-0e73-4502-a524-58cfddf02f53)
+This architecture diagram outlines the VitalIA application leveraging a client-server model with external integrations:
 
+Client Layer:
+
+Actor: User/Patient
+
+Device: Accesses the application via a Web Browser.
+
+Communication: Uses HTTP/HTTPS to interact with the frontend.
+
+Frontend Layer:
+
+Web Server: Hosts the User Interface, built with HTML and Bootstrap.
+
+Role: Responsible for rendering UI and making asynchronous REST API calls to the backend.
+
+Backend Layer:
+
+Backend Server:
+
+Implements core business logic using Django (Python framework).
+
+Exposes a RESTful API to the frontend.
+
+Communicates with other services (e.g., database, notifications, file storage).
+
+Database:
+
+SQLite used for data persistence (lightweight, suitable for development or small-scale applications).
+
+Stores patient records, appointments, etc.
+
+External Services:
+
+File and Document Storage:
+
+Used to manage and store medical files (e.g., .PDF, .JPG, .PNG).
+
+Accessed via HTTP/HTTPS, REST API, or optionally SFTP for secure file transfer.
+
+Notifications Service:
+
+Email via SMTP (e.g., SendGrid) and SMS via HTTP API (e.g., Twilio).
+
+Used for appointment reminders, confirmations, or general communication.
 
 
 ### 1.2. Component Diagram
